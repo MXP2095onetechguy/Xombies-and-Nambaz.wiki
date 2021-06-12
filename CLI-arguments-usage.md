@@ -8,4 +8,4 @@
 
 -fn, --FILENAME: name of the file, special usage: (-fn/--FILENAME) <name of the file>
 
--nm, --NOMUSIC: disable the music(sound effect is better)
+-nm, --NOMUSIX, --NOMUSIC: disable the music(sound effect is better)
