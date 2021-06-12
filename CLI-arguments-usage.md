@@ -6,4 +6,6 @@
 
 -ns, --NOSTAT: no stat writting prompt, less annoying during game
 
--fn --FILENAME: name of the file, special usage: (-fn/--FILENAME) <name of the file>
+-fn, --FILENAME: name of the file, special usage: (-fn/--FILENAME) <name of the file>
+
+-nm, --NOMUSIC: disable the music(sound effect is better)
